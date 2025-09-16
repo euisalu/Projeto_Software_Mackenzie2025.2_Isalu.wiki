@@ -93,3 +93,39 @@ Boundaries
 * * Telas: TelaAfiliacaoInicialView, TelaIdentificacaoView, TelaPerfilView, TelaTermoView, TelaStatusView.
 
 * * Repositórios: RepositorioVoluntario, RepositorioDocumento.
+
+
+
+SOLICITADO DIA 15/09/25 - LISTA DE CLASSES CANDIDATAS 
+
+
+
+## Fluxo de Telas
+Home → Auth → Perfil → Dashboard → Lista Org → Detalhe Org → Form Solicitação → Upload Docs → Revisão → Confirmação → Status/Notificações
+
+## Classes Candidatas
+
+### Entidades
+- **Usuario**
+- **Voluntario extends Usuario**
+- **Endereco**
+- **Organizacao**
+- **Unidade**
+- **SolicitacaoAfiliacao**
+- **Documento**
+- **RequisicaoDocumento**
+- **Notificacao**
+
+### Serviços / Regras
+- **AfiliacaoService**
+- **ServicoUpload**
+- **ValidacaoSolicitacaoService**
+
+### Repositórios
+- UsuarioRepository
+- VoluntarioRepository
+- OrganizacaoRepository
+- UnidadeRepository
+- SolicitacaoRepository
+- DocumentoRepository
+- NotificacaoRepository
