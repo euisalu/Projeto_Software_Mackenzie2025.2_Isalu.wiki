@@ -12,7 +12,7 @@ Este projeto faz parte da disciplina de Engenharia de Software e tem como objeti
 
 cenários de Uso Trabalhados  
 De acordo com oEspecificação de Requisitos, os cenários de uso que desenvolvi foram:  
-1. Cenário 1 – Solicita Afiliação (Visão Voluntário)
+1. Cenário 1 – Solicita Afiliação (Visão Voluntário)   
 2. Cenário 2 – Aprova Afiliação (Visão Rede Mais Social/Admin)
 
 
