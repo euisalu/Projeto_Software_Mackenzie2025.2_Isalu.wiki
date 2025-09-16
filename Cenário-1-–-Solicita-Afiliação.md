@@ -1,7 +1,7 @@
 (Visão Voluntário)
 **Objetivo**
 
-Esse cenário mostra o processo que uma pessoa, seja física ou jurídica, segue para solicitar afiliação como voluntária na Rede Mais Social.
+Esse cenário mostra o processo que uma pessoa física o segue para solicitar afiliação como voluntária na Rede Mais Social.
 
 **Pré-condições**
 
