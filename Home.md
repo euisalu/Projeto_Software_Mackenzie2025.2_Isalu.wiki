@@ -7,7 +7,7 @@ RA: **10730955**
 ---
 
 Tema do Projeto  
-Este projeto faz parte da disciplina de Engenharia de Software e tem como objetivo modelar uma parte da **plataforma Rede Mais Social**, que conecta voluntários e ONGs para fortalecer ações de solidariedade.  
+Este projeto faz parte da disciplina de Engenharia de Software e modela a **plataforma Rede Mais Social**, que conecta voluntários e ONGs para fortalecer ações de solidariedade.  
 
 
 
