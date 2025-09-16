@@ -93,3 +93,28 @@ Se não existirem ONGs compatíveis no momento, a aprovação é feita mesmo ass
 * Telas: TelaListaPendentesView, TelaDetalhesCandidatoView, TelaAprovacaoView, TelaResultadoView.
 
 * Repositórios: RepositorioVoluntario, RepositorioONG, RepositorioCampanha.
+
+
+SOLICITADO DIA 15/09/25 - LISTA DE CLASSES CANDIDATAS
+
+
+## Fluxo de Telas
+Login → Pendentes → Detalhe → Verificação Docs → Decisão → Confirmação → Auditoria
+
+## Classes Candidatas
+
+### Entidades
+- **Administrador extends Usuario**
+- **FluxoAprovacao**
+- **DecisaoAfiliacao**
+- **Auditoria**
+
+### Serviços / Regras
+- **PainelAprovacoesService**
+- **RelatorioAuditoriaService**
+- **NotificacaoService**
+
+### Repositórios
+- AdministradorRepository
+- DecisaoRepository
+- AuditoriaRepository
