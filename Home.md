@@ -19,7 +19,7 @@ De acordo com oEspecificação de Requisitos, os cenários de uso que desenvolvi
 
 
 👩🏻‍💻 Contribuição Individual  
-Estou realizando este projeto sozinha 
+Estou realizando este projeto sozinha pois entrei depois na matéria (transferência externa)
 
 
 Isadora Luisa Candini Marques (RA: 10730955)
