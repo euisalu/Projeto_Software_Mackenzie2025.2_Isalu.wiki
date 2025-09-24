@@ -118,3 +118,51 @@ Login → Pendentes → Detalhe → Verificação Docs → Decisão → Confirma
 - AdministradorRepository
 - DecisaoRepository
 - AuditoriaRepository
+
+
+
+SOLICITADO DIA 23/09/25 - Diagrama do Cenário 2 – Aprova Afiliação
+
+classDiagram
+  class SolicitacaoAfiliacao {
+    +id: UUID
+    +status: enum(rascunho,enviada,em_analise,aprovada,reprovada)
+  }
+
+  class Administrador {
+    +id: UUID
+    +nome: string
+    +matricula: string
+  }
+
+  class Avaliacao {
+    +id: UUID
+    +data: datetime
+    +parecer: text
+    +decisao: enum(aprovar,reprovar)
+  }
+
+  class HistoricoStatus {
+    +id: UUID
+    +data: datetime
+    +de: string
+    +para: string
+    +motivo: text
+  }
+
+  class Afiliacao {
+    +id: UUID
+    +dataInicio: date
+    +dataFim: date?
+    +situacao: enum(ativa,suspensa,encerrada)
+  }
+
+  SolicitacaoAfiliacao "1" -- "0..1" Avaliacao : recebe
+  Avaliacao "1" -- "1" Administrador : realizadaPor
+  SolicitacaoAfiliacao "1" -- "0..*" HistoricoStatus : gera
+  SolicitacaoAfiliacao "1" -- "0..1" Afiliacao : cria
+
+
+
+
+
