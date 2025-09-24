@@ -185,6 +185,7 @@ Diagrama do Cenário 2 – Aprova Afiliação
 
 
 ```mermaid 
+
 classDiagram
   class SolicitacaoAfiliacao {
     +id: UUID
