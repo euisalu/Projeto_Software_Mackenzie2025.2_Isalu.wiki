@@ -106,3 +106,75 @@ classDiagram
   Afiliacao "1" -- "1" Solicitante : pertenceA
 
 ```
+
+
+Diagrama do Cenário 1 – Solicita Afiliação
+```mermaid
+classDiagram
+  class Solicitante {
+    <<abstract>>
+    +id: UUID
+    +tipo: enum(PF|PJ)
+  }
+
+  class PessoaFisica {
+    +cpf: string
+    +nome: string
+    +dataNascimento: date
+  }
+
+  class PessoaJuridica {
+    +cnpj: string
+    +razaoSocial: string
+    +nomeFantasia: string
+  }
+
+  class RepresentanteLegal {
+    +id: UUID
+    +nome: string
+    +cpf: string
+    +cargo: string
+  }
+
+  class Endereco {
+    +logradouro: string
+    +numero: string
+    +complemento: string
+    +bairro: string
+    +cidade: string
+    +uf: string
+    +cep: string
+  }
+
+  class Contato {
+    +email: string
+    +telefone: string
+  }
+
+  class SolicitacaoAfiliacao {
+    +id: UUID
+    +dataCriacao: datetime
+    +status: enum(rascunho,enviada,em_analise,aprovada,reprovada)
+    +tipo: enum(PF,PJ)
+    +observacoes: text
+  }
+
+  class Documento {
+    +id: UUID
+    +tipo: string
+    +arquivoUrl: string
+    +dataEnvio: datetime
+    +validado: boolean
+  }
+
+  Solicitante <|-- PessoaFisica
+  Solicitante <|-- PessoaJuridica
+  PessoaJuridica "1" o-- "1..*" RepresentanteLegal : possui
+
+  Solicitante "1" *-- "1" Endereco : endereço
+  Solicitante "1" -- "1" Contato : contato
+
+  Solicitante "1" -- "0..*" SolicitacaoAfiliacao : cria
+  SolicitacaoAfiliacao "1" o-- "0..*" Documento : anexa
+
+```
