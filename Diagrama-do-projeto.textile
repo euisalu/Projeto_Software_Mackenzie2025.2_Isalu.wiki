@@ -99,3 +99,4 @@ classDiagram
   Avaliacao "1" -- "1" Administrador : realizadaPor
   SolicitacaoAfiliacao "1" -- "0..1" Afiliacao : criaQuandoAprovada
   Afiliacao "1" -- "1" Solicitante : pertenceA
+
