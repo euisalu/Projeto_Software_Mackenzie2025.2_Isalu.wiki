@@ -123,6 +123,8 @@ Login → Pendentes → Detalhe → Verificação Docs → Decisão → Confirma
 
 SOLICITADO DIA 23/09/25 - Diagrama do Cenário 2 – Aprova Afiliação
 
+
+```mermaid 
 classDiagram
   class SolicitacaoAfiliacao {
     +id: UUID
@@ -162,6 +164,7 @@ classDiagram
   SolicitacaoAfiliacao "1" -- "0..*" HistoricoStatus : gera
   SolicitacaoAfiliacao "1" -- "0..1" Afiliacao : cria
 
+```
 
 
 
