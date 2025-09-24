@@ -134,7 +134,7 @@ Home → Auth → Perfil → Dashboard → Lista Org → Detalhe Org → Form So
 
 
 SOLICITADO DIA 23/09/25 - Diagrama do Cenário 1 – Solicita Afiliação
-
+```mermaid
 classDiagram
   class Solicitante {
     <<abstract>>
@@ -201,3 +201,6 @@ classDiagram
 
   Solicitante "1" -- "0..*" SolicitacaoAfiliacao : cria
   SolicitacaoAfiliacao "1" o-- "0..*" Documento : anexa
+
+```
+
