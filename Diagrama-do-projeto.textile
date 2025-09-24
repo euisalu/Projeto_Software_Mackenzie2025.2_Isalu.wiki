@@ -1,5 +1,9 @@
 Diagrama do projeto 
 
+O diagrama consolidado unifica os dois cenários anteriores em uma visão única.
+Ele mostra desde o momento em que um solicitante cria uma solicitação até a decisão de aprovação ou reprovação.
+Também integra os elementos de histórico de status, avaliação e a criação da afiliação.
+Essa visão abrangente permite compreender o ciclo completo de vida da afiliação dentro da Rede Mais Social
 
 ```mermaid
 
@@ -109,6 +113,16 @@ classDiagram
 
 
 Diagrama do Cenário 1 – Solicita Afiliação
+
+v1.0 (23/09/2025)
+
+Neste cenário, o objetivo é permitir que uma pessoa física ou jurídica solicite a afiliação à Rede Mais Social.
+O solicitante deve fornecer dados cadastrais, endereço, contato e documentos comprobatórios.
+No caso de pessoa jurídica, é obrigatório indicar pelo menos um representante legal.
+Cada solicitação pode incluir diferentes tipos de documentos e passa por estados como rascunho, enviada e em análise.
+Esse diagrama modela as entidades centrais do processo e seus relacionamentos, preparando a base para a avaliação posterior.
+
+
 ```mermaid
 classDiagram
   class Solicitante {
@@ -183,8 +197,16 @@ classDiagram
 
 Diagrama do Cenário 2 – Aprova Afiliação
 
+v1.0 (23/09/2025)
 
-```mermaid 
+Neste cenário, está na etapa de aprovação ou reprovação da solicitação.
+Um administrador é responsável por analisar a solicitação e emitir uma avaliação formal.
+Cada decisão é registrada no histórico de status, garantindo rastreabilidade das mudanças.
+Quando aprovada, a solicitação gera uma afiliação ativa, que pode posteriormente ser suspensa ou encerrada.
+O diagrama reflete esse fluxo de decisão e os relacionamentos entre administrador, avaliação e afiliação.
+
+
+```mermaid
 
 classDiagram
   class SolicitacaoAfiliacao {
